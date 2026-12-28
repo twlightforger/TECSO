@@ -1,3 +1,4 @@
+
 import {
   createContext, useCallback, useContext, useEffect, useRef, useState,
   type ReactNode, type InputHTMLAttributes, type TextareaHTMLAttributes, type SelectHTMLAttributes,
@@ -62,7 +63,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
   );
 }
 
-/* ---------------------------------------------------------------- confirm dialog (safe option focused first) */
+/* ---------------------------------------------------------------- confirm dialog */
 export function ConfirmDialog(props: {
   title: string;
   children: ReactNode;
@@ -274,14 +275,15 @@ export function ImageUpload({ label, value, onChange, shape = "wide" }: { label:
   );
 }
 
+/* ---------------------------------------------------------------- TECSO logo */
 export function Logo({ light = false, className = "" }: { light?: boolean; className?: string }) {
   return (
-    <span className={`inline-flex items-center gap-2 font-display text-xl font-extrabold tracking-tight ${light ? "text-white" : "text-brand"} ${className}`}>
-      <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden>
-        <rect width="32" height="32" rx="7" fill={light ? "#FFFFFF" : "#0B3D2E"} />
-        <path d="M8 10h16M16 10v13" stroke={light ? "#0B3D2E" : "#fff"} strokeWidth="3.2" strokeLinecap="round" />
-      </svg>
-      TECSO
+    <span className={`inline-flex items-center ${className}`}>
+      <img
+        src="/Duck-ai-image-2026-12-28-18-07.jpeg"
+        alt="TECSO"
+        className="h-10 w-auto max-w-[160px] object-contain"
+      />
     </span>
   );
 }
