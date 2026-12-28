@@ -28,5 +28,4 @@ jobs:
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           TECSO_ADMIN_PASSWORD: ${{ secrets.TECSO_ADMIN_PASSWORD }}
-          TECSO_SECRET_KEY: ${{ secrets.TECSO_SECRET_KEY }}
         run: python -m app.seed
